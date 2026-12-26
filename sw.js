@@ -1,5 +1,5 @@
 // FirstClub service worker: app shell works offline; images are cached as you browse.
-const VERSION = 'firstclub-demo-2cfa3ca05dc2cd26f18f592c02f40e7d1217b283';
+const VERSION = 'firstclub-demo-13d0ad8e56af2bd981f7c6bffeb929e9fda60cab';
 const SHELL = [
   './', './index.html', './styles.css', './app.js', './data.js', './catalog.js', './product-photos.js', './manifest.webmanifest',
   './assets/icons/icon-192.png', './assets/icons/icon-512.png', './assets/christmas-hero.jpg',

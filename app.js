@@ -2552,7 +2552,30 @@ render(true);
 // Local development (localhost / 127.0.0.1): no service worker, so edits and images always come fresh
 // from the local server. Any worker and cache left from an earlier visit are removed.
 const isLocalDev = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
-if ('serviceWorker' in navigator) {
+const isFirstClubAndroid = navigator.userAgent.includes('FirstClubAndroid/');
+if (isFirstClubAndroid) {
+  const currentVersion = document.querySelector('meta[name="firstclub-version"]')?.content;
+  let checking = false;
+  const checkForUpdate = async () => {
+    if (!currentVersion || checking || document.hidden) return;
+    checking = true;
+    try {
+      const response = await fetch(location.pathname, { cache: 'no-store' });
+      if (!response.ok) return;
+      const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+      const nextVersion = page.querySelector('meta[name="firstclub-version"]')?.content;
+      if (nextVersion && nextVersion !== currentVersion) location.reload();
+    } catch {
+      // Retry when the connection returns.
+    } finally {
+      checking = false;
+    }
+  };
+  setInterval(checkForUpdate, 30000);
+  document.addEventListener('visibilitychange', checkForUpdate);
+}
+
+if ('serviceWorker' in navigator && !isFirstClubAndroid) {
   if (isLocalDev) {
     navigator.serviceWorker.getRegistrations().then(regs => regs.forEach(r => r.unregister())).catch(() => { });
     if (window.caches) caches.keys().then(keys => keys.forEach(k => caches.delete(k))).catch(() => { });
