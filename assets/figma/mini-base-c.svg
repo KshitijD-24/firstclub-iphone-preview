@@ -1,0 +1,28 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="143.907" height="169.907" viewBox="0 0 143.907 169.907" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Subtract" filter="url(#filter0_dd_0_486)">
+<use xlink:href="#stroke0_0_486" fill="white"/>
+<mask id="stroke1_0_486" fill="white">
+<use xlink:href="#stroke0_0_486"/>
+</mask>
+<path d="M71.9535 3.95349C109.509 3.95349 139.953 34.3981 139.953 71.9535V165.953H3.95349V71.9535C3.95349 34.3981 34.3981 3.95349 71.9535 3.95349ZM71.6009 11.9535C55.4428 11.9536 40.7769 18.3414 29.9896 28.7289C25.451 33.0993 29.0541 39.9534 35.3549 39.9535H107.847C114.148 39.9533 117.751 33.0993 113.212 28.7289C102.425 18.3414 87.7591 11.9536 71.6009 11.9535Z" stroke-width="1.5814" stroke="#E6E8E3" mask="url(#stroke1_0_486)"/>
+</g>
+<defs>
+<filter id="filter0_dd_0_486" x="-1.19209e-07" y="-1.19209e-07" width="143.907" height="169.907" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="0.790698" dy="-0.790698"/>
+<feGaussianBlur stdDeviation="1.5814"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0705882 0 0 0 0 0.0901961 0 0 0 0 0.0823529 0 0 0 0.08 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_486"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-0.790698" dy="0.790698"/>
+<feGaussianBlur stdDeviation="1.5814"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.0705882 0 0 0 0 0.0901961 0 0 0 0 0.0823529 0 0 0 0.08 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_0_486" result="effect2_dropShadow_0_486"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_0_486" result="shape"/>
+</filter>
+<path id="stroke0_0_486" d="M71.9535 3.95349C109.509 3.95349 139.953 34.3981 139.953 71.9535V165.953H3.95349V71.9535C3.95349 34.3981 34.3981 3.95349 71.9535 3.95349ZM71.6009 11.9535C55.4428 11.9536 40.7769 18.3414 29.9896 28.7289C25.451 33.0993 29.0541 39.9534 35.3549 39.9535H107.847C114.148 39.9533 117.751 33.0993 113.212 28.7289C102.425 18.3414 87.7591 11.9536 71.6009 11.9535Z"/>
+</defs>
+</svg>
